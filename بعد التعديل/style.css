@@ -1,0 +1,583 @@
+/* style.css - تصميم مطابق للصورة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Traditional Arabic', 'Amiri', 'Scheherazade', 'Times New Roman', serif;
+    background: #d4c8b0;
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* البطاقة الرئيسية - نفس تصميم الصورة */
+.dog-card {
+    width: 900px;
+    max-width: 100%;
+    background: #f5e9d8;
+    border: 3px solid #2c1810;
+    padding: 35px 45px;
+    margin: 25px auto;
+    box-shadow: 12px 12px 0 #5c3e2e;
+    position: relative;
+}
+
+/* عنوان الصفحة */
+.page-title {
+    font-size: 42px;
+    font-weight: bold;
+    text-align: center;
+    color: #4a2512;
+    margin-bottom: 30px;
+    border-bottom: 3px solid #8b5a2b;
+    padding-bottom: 15px;
+    text-shadow: 2px 2px 0 #d4a574;
+}
+
+/* تنسيق الحقول */
+.field-row {
+    display: flex;
+    align-items: baseline;
+    margin-bottom: 12px;
+    font-size: 26px;
+    line-height: 1.8;
+    border-bottom: 1px dashed #8b5a2b;
+    padding-bottom: 5px;
+}
+
+.field-label {
+    font-weight: bold;
+    color: #3d2b1a;
+    min-width: 150px;
+    font-size: 28px;
+}
+
+.field-content {
+    color: #4a2512;
+    margin-right: 20px;
+    font-size: 26px;
+    flex: 1;
+}
+
+/* الحقول المتكررة */
+.repeated-field {
+    margin-right: 150px;
+    color: #4a2512;
+    font-size: 26px;
+    margin-bottom: 8px;
+    padding-right: 20px;
+}
+
+/* تذييل البطاقة */
+.card-footer {
+    margin-top: 30px;
+    border-top: 3px solid #8b5a2b;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-label {
+    font-size: 30px;
+    font-weight: bold;
+    color: #4a2512;
+}
+
+.footer-content {
+    font-size: 28px;
+    color: #8b1e1e;
+    font-weight: bold;
+}
+
+/* قائمة التنقل */
+.nav-menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin: 30px 0;
+    padding: 20px;
+    background: #5c3e2e;
+    border: 3px solid #2c1810;
+}
+
+.nav-link {
+    color: #f5e9d8;
+    text-decoration: none;
+    font-size: 24px;
+    padding: 10px 20px;
+    background: #8b5a2b;
+    border: 2px solid #d4a574;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.nav-link:hover {
+    background: #d4a574;
+    color: #2c1810;
+    transform: scale(1.05);
+}
+
+/* الصور */
+.dog-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border: 3px solid #8b5a2b;
+    margin: 20px 0;
+    box-shadow: 8px 8px 0 #5c3e2e;
+}
+
+/* حقول النموذج لصفحة اتصل بنا */
+.form-input {
+    width: 100%;
+    padding: 12px;
+    font-size: 24px;
+    font-family: inherit;
+    border: 2px solid #8b5a2b;
+    background: #fff9ed;
+    margin-bottom: 15px;
+}
+
+textarea.form-input {
+    height: 150px;
+}
+
+.submit-btn {
+    background: #5c3e2e;
+    color: #f5e9d8;
+    font-size: 28px;
+    padding: 15px 40px;
+    border: 3px solid #d4a574;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+}
+
+.submit-btn:hover {
+    background: #8b5a2b;
+}
+/* إضافة مؤثرات الدارك مود */
+:root {
+    --bg-color: #d4c8b0;
+    --card-bg: #f5e9d8;
+    --text-color: #2c1810;
+    --border-color: #2c1810;
+    --label-color: #3d2b1a;
+    --content-color: #c27b1f;
+    --repeated-color: #c27b1f;
+    --footer-color: #8b1e1e;
+    --nav-bg: #5c3e2e;
+    --nav-link: #f5e9d8;
+    --nav-link-bg: #8b5a2b;
+    --shadow-color: #5c3e2e;
+    --input-bg: #fff9ed;
+}
+
+body.dark-mode {
+    --bg-color: #1a1a1a;
+    --card-bg: #2d2d2d;
+    --text-color: #e0e0e0;
+    --border-color: #8b5a2b;
+    --label-color: #d4a574;
+    --content-color: #88c0d0;
+    --repeated-color: #a3be8c;
+    --footer-color: #bf616a;
+    --nav-bg: #2d2d2d;
+    --nav-link: #e0e0e0;
+    --nav-link-bg: #4a4a4a;
+    --shadow-color: #000000;
+    --input-bg: #3d3d3d;
+}
+
+body {
+    background: var(--bg-color);
+    transition: all 0.3s ease;
+}
+
+.dog-card {
+    background: var(--card-bg);
+    border-color: var(--border-color);
+    color: var(--text-color);
+    box-shadow: 12px 12px 0 var(--shadow-color);
+}
+
+.page-title {
+    color: var(--label-color);
+}
+
+.field-label {
+    color: var(--label-color);
+}
+
+.field-content {
+    color: var(--content-color);
+}
+
+.repeated-field {
+    color: var(--repeated-color);
+}
+
+.footer-label {
+    color: var(--label-color);
+}
+
+.footer-content {
+    color: var(--footer-color);
+}
+
+.nav-menu {
+    background: var(--nav-bg);
+    border-color: var(--border-color);
+}
+
+.nav-link {
+    color: var(--nav-link);
+    background: var(--nav-link-bg);
+    border-color: var(--border-color);
+}
+
+.nav-link:hover {
+    background: var(--nav-link);
+    color: var(--nav-link-bg);
+}
+
+.form-input {
+    background: var(--input-bg);
+    color: var(--text-color);
+    border-color: var(--border-color);
+}
+
+.dog-image {
+    border-color: var(--border-color);
+    box-shadow: 8px 8px 0 var(--shadow-color);
+}
+
+/* زر الدارك مود */
+.dark-mode-toggle {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.theme-switch {
+    width: 60px;
+    height: 30px;
+    background: #5c3e2e;
+    border-radius: 30px;
+    position: relative;
+    cursor: pointer;
+    border: 2px solid #d4a574;
+}
+
+.theme-switch::after {
+    content: '🌞';
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 26px;
+    height: 26px;
+    background: #f5e9d8;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    transition: transform 0.3s ease;
+}
+
+body.dark-mode .theme-switch::after {
+    content: '🌙';
+    transform: translateX(30px);
+    background: #2d2d2d;
+}
+
+.theme-label {
+    font-size: 18px;
+    color: var(--text-color);
+    font-weight: bold;
+}
+
+/* تحسين التجاوب مع الشاشات الصغيرة */
+@media (max-width: 768px) {
+    .dark-mode-toggle {
+        top: 10px;
+        left: 10px;
+    }
+    
+    .theme-switch {
+        width: 50px;
+        height: 25px;
+    }
+    
+    .theme-switch::after {
+        width: 21px;
+        height: 21px;
+        font-size: 14px;
+    }
+    
+    body.dark-mode .theme-switch::after {
+        transform: translateX(25px);
+    }
+}
+/* إضافة أزرار تحكم الخط */
+.font-controls {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+    display: flex;
+    gap: 10px;
+    background: var(--card-bg);
+    padding: 10px;
+    border-radius: 40px;
+    border: 2px solid var(--border-color);
+    box-shadow: 5px 5px 0 var(--shadow-color);
+    direction: ltr; /* للأزرار تكون بالاتجاه العادي */
+}
+
+.font-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid var(--border-color);
+    background: var(--nav-link-bg);
+    color: var(--nav-link);
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.font-btn:hover {
+    transform: scale(1.1);
+    background: var(--nav-link);
+    color: var(--nav-link-bg);
+}
+
+.font-btn.reset {
+    font-size: 20px;
+    width: 50px;
+    border-radius: 30px;
+    background: var(--footer-color);
+}
+
+.font-size-indicator {
+    position: fixed;
+    top: 80px;
+    right: 20px;
+    background: var(--card-bg);
+    color: var(--text-color);
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: 2px solid var(--border-color);
+    font-size: 16px;
+    font-weight: bold;
+    z-index: 1000;
+    box-shadow: 3px 3px 0 var(--shadow-color);
+}
+
+/* تحسين التجاوب للشاشات الصغيرة */
+@media (max-width: 768px) {
+    .font-controls {
+        top: 10px;
+        right: 10px;
+        padding: 5px;
+    }
+    
+    .font-btn {
+        width: 35px;
+        height: 35px;
+        font-size: 20px;
+    }
+    
+    .font-btn.reset {
+        width: 45px;
+        font-size: 16px;
+    }
+    
+    .font-size-indicator {
+        top: 70px;
+        right: 10px;
+        font-size: 14px;
+        padding: 5px 10px;
+    }
+}
+
+/* عند وجود الدارك مود والتحكم بالخط معاً */
+.dark-mode-toggle {
+    left: 20px;
+    right: auto;
+}
+
+/* تعديل وضع الأزرار في الشاشات الصغيرة */
+@media (max-width: 768px) {
+    .dark-mode-toggle {
+        left: 10px;
+    }
+}
+
+/* إضافة متغيرات لحجم الخط */
+:root {
+    --base-font-size: 16px;
+    --field-font-size: 26px;
+    --title-font-size: 42px;
+    --label-font-size: 28px;
+    --nav-font-size: 24px;
+}
+
+body {
+    font-size: var(--base-font-size);
+}
+
+/* تحديث أحجام الخطوط لاستخدام المتغيرات */
+.page-title {
+    font-size: var(--title-font-size);
+}
+
+.field-row {
+    font-size: var(--field-font-size);
+}
+
+.field-label {
+    font-size: var(--label-font-size);
+}
+
+.field-content {
+    font-size: var(--field-font-size);
+}
+
+.repeated-field {
+    font-size: var(--field-font-size);
+}
+
+.footer-label {
+    font-size: 30px;
+}
+
+.footer-content {
+    font-size: 28px;
+}
+
+.nav-link {
+    font-size: var(--nav-font-size);
+}
+
+/* تحسين التباين مع تغيير حجم الخط */
+body.font-small {
+    --base-font-size: 14px;
+    --field-font-size: 22px;
+    --title-font-size: 36px;
+    --label-font-size: 24px;
+    --nav-font-size: 20px;
+}
+
+body.font-medium {
+    --base-font-size: 16px;
+    --field-font-size: 26px;
+    --title-font-size: 42px;
+    --label-font-size: 28px;
+    --nav-font-size: 24px;
+}
+
+body.font-large {
+    --base-font-size: 18px;
+    --field-font-size: 30px;
+    --title-font-size: 48px;
+    --label-font-size: 32px;
+    --nav-font-size: 28px;
+}
+
+body.font-xlarge {
+    --base-font-size: 20px;
+    --field-font-size: 34px;
+    --title-font-size: 54px;
+    --label-font-size: 36px;
+    --nav-font-size: 32px;
+}
+/* تنسيق الشعار واسم الموقع */
+.site-header {
+    width: 100%;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.logo-container {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    background: var(--card-bg);
+    padding: 15px 40px;
+    border-radius: 80px;
+    border: 3px solid var(--border-color);
+    box-shadow: 8px 8px 0 var(--shadow-color);
+    transition: all 0.3s ease;
+}
+
+.logo-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 12px 12px 0 var(--shadow-color);
+}
+
+.site-logo {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    filter: drop-shadow(2px 2px 0 var(--shadow-color));
+    transition: transform 0.3s ease;
+}
+
+.logo-container:hover .site-logo {
+    transform: rotate(10deg);
+}
+
+.site-name {
+    font-size: 36px;
+    color: var(--text-color);
+    font-weight: bold;
+    margin: 0;
+    text-shadow: 3px 3px 0 rgba(139, 90, 43, 0.2);
+    letter-spacing: 1px;
+}
+
+/* تحسين للشاشات الصغيرة */
+@media (max-width: 768px) {
+    .logo-container {
+        padding: 10px 25px;
+        gap: 10px;
+    }
+    
+    .site-logo {
+        width: 45px;
+        height: 45px;
+    }
+    
+    .site-name {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    .site-name {
+        font-size: 22px;
+    }
+    
+    .site-logo {
+        width: 35px;
+        height: 35px;
+    }
+}
